@@ -1,23 +1,23 @@
 ## HTML
 - GET / StatePagesController#root
 
-##API ENDPOINT
+## API ENDPOINT
 
-###users
+### users
 - GET /api/users
 - POST /api/users
 
-###session
+### session
 - POST /api/session
 - DELETE /api/session
 
-###restaurants
+### restaurants
 - GET /api/restaurants
 - GET /api/restaurants/:id
 - POST /api/restaurants/
 - PATCH /api/restaurants/:id
 
-###reviews
+### reviews
 - GET /api/reviews/:id
 - GET /api/restaurants/:id/reviews
 - POST /api/restaurants/:id/reviews
