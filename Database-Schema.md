@@ -2,7 +2,7 @@ Database Schema
 
 ### user
 | Column Name   | Column Type   |        Requires      |
-| ------------- |:-------------:| :--------------------|
+| :------------- |:-------------| :--------------------|
 | id            | integer       | not null, primary key|
 | username      | string        | not null, indexed, unique |
 | email         | string        | not null, indexed, unique |
