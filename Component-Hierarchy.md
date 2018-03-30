@@ -22,6 +22,11 @@
 
 
 ### Restaurants
++ RestaurantShowContainer
++ RestaurantSearchContainer
++ RestaurantIndexContainer
+       - RestaurantIndex
+       - RestaurantIndexItem
 
 
 ### Reservations
