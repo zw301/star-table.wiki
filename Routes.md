@@ -1,4 +1,4 @@
-##HTML
+## HTML
 - GET / StatePagesController#root
 
 ##API ENDPOINT
