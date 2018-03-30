@@ -1,6 +1,6 @@
-Welcome to the fullstack wiki!
-
-# Open Table
+### Welcome to the fullstack wiki!
+ 
+### Open Table
 
 + [Component Hierarchy](https://github.com/zw301/fullstack/wiki/Component-Hierarchy)
 
