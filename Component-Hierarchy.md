@@ -1,9 +1,38 @@
-## General
+### General
 + App
-     - Header(including NavBar)
-     - MainPage(Reservation, Restaurant List)
-     - Join Us
+     - NavBar
+     - MainPage
      - Footer
 
-## Session Form
+### NavBar
++ SessionFormContainer
+
+
+### MainPage
++ RestaurantSearchContainer
++ RestaurantShowContainer
+
+
+### Footer
+
+
+### Session Form
++ SessionFormContainer
++ SessionForm
+
+
+### Restaurants
+
+
+### Reservations
++ ReservationFormContainer
++ ReservationForm
+
+### Reviews
++ ReviewFormContainer
++ ReviewIndexContainer
+       - ReviewIndex
+       - ReviewIndexItem
+
+### Favorites
 
