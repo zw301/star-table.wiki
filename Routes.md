@@ -32,12 +32,12 @@
 - PATCH /api/reviews/:id
 - DELETE /api/reviews/:id
 
-###favorites
-- GET /api/restaurants/:id/favorites
+### favorites
+- GET /api/users/:id/favorites
 - POST /api/restaurants/:id/favorites
 - DELETE /api/favorites/:id
 
-##FRONTEND ROUTES
+## FRONTEND ROUTES
 - login
 - signup
 - restaurants/
