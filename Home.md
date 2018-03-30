@@ -1,11 +1,13 @@
 Welcome to the fullstack wiki!
 
-[Component Hierarchy](https://github.com/zw301/fullstack/wiki/Component-Hierarchy)
+# Open Table
 
-[Database Schema](https://github.com/zw301/fullstack/wiki/Database-Schema)
++ [Component Hierarchy](https://github.com/zw301/fullstack/wiki/Component-Hierarchy)
 
-[Routes](https://github.com/zw301/fullstack/wiki/Routes)
++ [Database Schema](https://github.com/zw301/fullstack/wiki/Database-Schema)
 
-[Sample State](https://github.com/zw301/fullstack/wiki/Sample-State)
++ [Routes](https://github.com/zw301/fullstack/wiki/Routes)
 
-[Wireframes](https://github.com/zw301/fullstack/wiki/Wireframes)
++ [Sample State](https://github.com/zw301/fullstack/wiki/Sample-State)
+
++ [Wireframes](https://github.com/zw301/fullstack/wiki/Wireframes)
