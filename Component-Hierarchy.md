@@ -1,10 +1,7 @@
 ## General
 + App
      - Header(including NavBar)
-     - MainPage
-             + Reservation
-             + Restaurant List
-             + City List
+     - MainPage(Reservation, Restaurant List)
      - Join Us
      - Footer
 
