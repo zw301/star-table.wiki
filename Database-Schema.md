@@ -47,8 +47,6 @@ Database Schema
 | :------------- |:-------------| :--------------------|
 | id            | integer       | not null, primary key|
 | user_id       | integer       | not null, foreign key|
-| restaurant_id | integer       | not null, foreign key|
-| reservation_id| integer       | not null, foreign key|
 | restaurant_id | integer       | not null             |
 |        rating | integer       | not null             |
 |       comment | text          | not null             |
