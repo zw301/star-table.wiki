@@ -1,3 +1,3 @@
 Wireframes
 
-![](https://ibb.co/bBkdAS)
+[](https://ibb.co/bBkdAS)
