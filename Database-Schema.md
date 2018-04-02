@@ -39,7 +39,7 @@ Database Schema
 | id            | integer       | not null, primary key|
 | user_id       | integer       | not null, foreign key|
 | restaurant_id | string        | not null, indexed    |
-|time           | integer       | not null             |
+|time           | string       | not null             |
 |date           | string        | not null             |
 |seats          | integer       | not null             |
 
