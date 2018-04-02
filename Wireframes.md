@@ -24,4 +24,4 @@ Search Result Page
 
 Add Restaurant Page
 
-![](https://cdn1.imggmi.com/uploads/2018/4/2/9a875dcf218611dc07cd75b639487f68-full.png)
+![](https://cdn1.imggmi.com/uploads/2018/4/2/b1608b5d6e69dd0c225aeed972f1a0eb-full.png)
