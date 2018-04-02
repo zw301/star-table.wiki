@@ -1,7 +1,7 @@
 Sample State
 ```
 {
-entities: {
+  entities: {
     restaurants: {
       1: {
         name: 'Masa',
