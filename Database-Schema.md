@@ -1,16 +1,16 @@
 Database Schema
 
 ### user
-| Column Name   | Data Type   |        Requires      |
-| :------------- |:-------------| :--------------------|
-| id            | integer       | not null, primary key|
-| username      | string        | not null, indexed, unique |
-| email         | string        | not null, indexed, unique |
-| first_name    | string        | not null         |
-| last_name     | string        | not null       |
-| phone_number  | string        | optional      |
-|password_digest| string        | not null             |
-|session_token  | string        | not null             |
+| Column Name    | Data Type     |        Requires      |
+| :------------- |:------------- | :--------------------|
+| id             | integer       | not null, primary key|
+| username       | string        | not null, indexed, unique |
+| email          | string        | not null, indexed, unique |
+| first_name     | string        | not null         |
+| last_name      | string        | not null       |
+| phone_number   | string        | optional      |
+|password_digest | string        | not null             |
+|session_token   | string        | not null             |
 - has_many reservations, (references reservation)
 - has_many favorites, (references favorite)
 - has_many restaurants, (through favorites)
@@ -30,6 +30,7 @@ Database Schema
 | open_time     | string        | not null             |
 | close_time    | string        | not null             |
 | cuisine       | string        | not null             |
+| logo_img      | string        | not null             |
 | rating        | integer       |  optional            |
 |num_of_rating  | integer       |  optional            |
 |num_of_review  | integer       |  optional            |
@@ -38,17 +39,19 @@ Database Schema
 - has_many photos
 - has_many reviews
 
+- logo_img: ensure_img_url method or a default)
+
 ### photo
-| Column Name   | Data Type   |        Requires      |
-| :------------- |:-------------| :--------------------|
-| id            | string        |   not null, primary key  |
-|url            | integer       |  not null  |
-|restaurant_id  | integer       | not null, foreign key (references restaurant), index|
-- belongs_to a restaurant
+| Column Name   | Data Type     |        Requires      |
+| :-------------|:------------- | :--------------------|
+| id            | string        |  not null, primary key  |
+|url            | string        |  not null  |
+|restaurant_id  | integer       | not null, foreign key, index|
+- belongs_to a restaurant, (references restaurant)
 
 ### reservation
-| Column Name   | Data Type   |        Requires      |
-| :------------- |:-------------| :--------------------|
+| Column Name   | Data Type     |        Requires      |
+| :-------------|:------------- | :--------------------|
 | id            | integer       | not null, primary key|
 | user_id       | integer       | not null, foreign key|
 | restaurant_id | string        | not null, indexed    |
@@ -77,3 +80,4 @@ Database Schema
 | rating        | integer       | not null             |
 | comment       | text          |             |
 - has_one restaurant, (references restaurant)
+- Index on [user_id, product_id] unique: true
