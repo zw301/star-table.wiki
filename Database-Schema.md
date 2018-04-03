@@ -34,7 +34,6 @@ Database Schema
 | `rating`        | integer       |  optional            |
 |`num_of_rating`  | integer       |  optional            |
 |`num_of_review`  | integer       |  optional            |
-- has_many users, (through favorites)
 - has_many reservations, (references reservation)
 - has_many photos
 - has_many reviews
