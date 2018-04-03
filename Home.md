@@ -13,3 +13,5 @@
 + [Sample State](https://github.com/zw301/fullstack/wiki/Sample-State)
 
 + [Wireframes](https://github.com/zw301/fullstack/wiki/Wireframes)
+
++ [MVP List](https://github.com/zw301/starTable/wiki/MVP-List)
