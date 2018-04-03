@@ -1,6 +1,6 @@
 Database Schema
 
-### user
+## `user`
 | Column Name    | Data Type     |        Requires      |
 | :------------- |:------------- | :--------------------|
 | `id`          | integer       | not null, primary key|
@@ -16,7 +16,7 @@ Database Schema
 - has_many restaurants, (through favorites)
 
 
-### restaurant
+## `restaurant`
 | Column Name   | Data Type   |        Requires      |
 | :------------- |:-------------| :--------------------|
 | `id`            | integer       | not null, primary key|
@@ -41,7 +41,7 @@ Database Schema
 
 - logo_img: ensure_img_url method or a default)
 
-### photo
+## `photo`
 | Column Name   | Data Type     |        Requires      |
 | :-------------|:------------- | :--------------------|
 | `id`            | string        |  not null, primary key  |
@@ -49,7 +49,7 @@ Database Schema
 |`restaurant_id`  | integer       | not null, foreign key, index|
 - belongs_to a restaurant, (references restaurant)
 
-### reservation
+## `reservation`
 | Column Name   | Data Type     |        Requires      |
 | :-------------|:------------- | :--------------------|
 | `id`            | integer       | not null, primary key|
@@ -62,7 +62,7 @@ Database Schema
 - has_one restaurant, (references restaurant)
 
 
-### favorite
+## `favorite`
 | Column Name   | Data Type   |        Requires      |
 | :------------- |:-------------| :--------------------|
 | `id`            | integer       | not null, primary key|
@@ -71,7 +71,7 @@ Database Schema
 
 
 
-### review
+## `review`
 | Column Name   | Data Type   |        Requires      |
 | :------------- |:-------------| :--------------------|
 | `id`            | integer       | not null, primary key|
