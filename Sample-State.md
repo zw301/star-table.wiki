@@ -5,7 +5,7 @@ Sample State
     users: {
       99: {
         username: 'psyduck',
-        email: psyduck@pokemon.com",
+        email: 'psyduck@pokemon.com',
         first_name: 'Psyaya',
         last_name: 'Duck',
         phone_number: ''
