@@ -79,3 +79,4 @@ Database Schema
 | `rating`        | integer       | not null, include:[1,2,3,4,5] |
 | `comment`       | text          | optional           |
 - has_one restaurant, (references restaurant)
+cutomer validation in model
