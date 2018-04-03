@@ -76,6 +76,6 @@ Database Schema
 | `id`            | integer       | not null, primary key|
 | `user_id`       | integer       | not null, foreign key|
 | `restaurant_id` | integer       | not null             |
-| `rating`        | integer       | not null             |
-| `comment`       | text          |             |
+| `rating`        | integer       | not null, include:[1,2,3,4,5] |
+| `comment`       | text          | optional           |
 - has_one restaurant, (references restaurant)
