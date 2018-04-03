@@ -2,7 +2,7 @@
  
 # Star Table P
 
-[StarTable Live ( coming soon...)](https://github.com/zw301/starTable/wiki)
+[StarTable Live](https://github.com/zw301/starTable/wiki)  ( coming soon...)
 
 + [Component Hierarchy](https://github.com/zw301/fullstack/wiki/Component-Hierarchy)
 
