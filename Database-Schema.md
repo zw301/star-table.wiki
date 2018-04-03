@@ -26,12 +26,15 @@ Database Schema
 | open_time     | string        | not null             |
 | close_time    | string        | not null             |
 | cuisine       | string        | not null             |
-| images_url    | text          | not null             |
 | rating        | integer       |             |
 |num_of_rating  | integer       |             |
 |num_of_review  | integer       |             |
 
-
+### photo
+| id            | string        |   not null, primary key  |
+|url            | integer       |  not null  |
+|restaurant_id  | integer       | not null, foreign key (references restaurant), index|
+- belongs_to a restaurant
 
 ### reservation
 | Column Name   | Data Type   |        Requires      |
