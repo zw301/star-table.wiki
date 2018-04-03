@@ -5,11 +5,11 @@
 
 ### Users
 - GET /api/users/:id
-- POST /api/users(sign up) 
+- POST /api/users (sign up) 
 
 ### Session
-- POST /api/session(login)
-- DELETE /api/session(logout)
+- POST /api/session (login)
+- DELETE /api/session (logout)
 
 ### Restaurants
 - GET /api/restaurants
