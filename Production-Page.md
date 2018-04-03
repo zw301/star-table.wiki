@@ -1,6 +1,4 @@
 ### Welcome to the star Table wiki!
- 
-# Production Page
 
 [StarTable Live](https://github.com/zw301/starTable/wiki)  ( coming soon...)
 
