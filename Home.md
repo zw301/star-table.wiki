@@ -1,4 +1,4 @@
-### Welcome to the star Table wiki!
+### Welcome to the Star Table wiki!
 
 [StarTable Live](https://github.com/zw301/starTable/wiki)  ( coming soon...)
 
