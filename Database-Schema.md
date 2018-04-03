@@ -31,6 +31,8 @@ Database Schema
 |num_of_review  | integer       |             |
 
 ### photo
+| Column Name   | Data Type   |        Requires      |
+| :------------- |:-------------| :--------------------|
 | id            | string        |   not null, primary key  |
 |url            | integer       |  not null  |
 |restaurant_id  | integer       | not null, foreign key (references restaurant), index|
