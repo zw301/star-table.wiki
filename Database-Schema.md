@@ -80,4 +80,4 @@ Database Schema
 | `rating`        | integer       | not null             |
 | `comment`       | text          |             |
 - has_one restaurant, (references restaurant)
-- Index on [user_id, product_id] unique: true
+- Index on [`user_id`, `product_id`] unique: true
