@@ -3,7 +3,7 @@ Database Schema
 ### user
 | Column Name    | Data Type     |        Requires      |
 | :------------- |:------------- | :--------------------|
-| back_ticked id             | integer       | not null, primary key|
+|<code>id<code/>          | integer       | not null, primary key|
 | username       | string        | not null, indexed, unique |
 | email          | string        | not null, indexed, unique |
 | first_name     | string        | not null         |
