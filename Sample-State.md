@@ -4,6 +4,7 @@ Sample State
   entities: {
     users: {
       99: {
+        id: 99,
         username: 'psyduck',
         email: 'psyduck@pokemon.com',
         firstName: 'Psyaya',
@@ -13,6 +14,7 @@ Sample State
     }
     restaurants: {
       1: {
+        id: 1,
         ownerId: 1,
         name: 'Masa',
         address: '10 Columbus Cir',
@@ -31,6 +33,7 @@ Sample State
     }
     photos: {
       2: {
+        id: 2,
         url: 'https://si.wsj.net/public/resources/images/BN-EF782_mag091_GR_20140822172842.jpg',
         restaurantId: 1
       }
@@ -38,6 +41,7 @@ Sample State
     }
     reservations: {
       10: {
+        id: 10,
         userId: 12,
         restaurantId: 1,
         time: '18:00:00',
@@ -48,6 +52,7 @@ Sample State
     }
     favorites: {
       12: {
+        id: 12,
         userId: 11,
         restaurantId: 1,
       }
@@ -55,6 +60,7 @@ Sample State
     }
     reviews: {
       20: {
+        id: 20,
         userId: 16,
         restaurantId: 2,
         rating: 5,
@@ -74,10 +80,14 @@ Sample State
   },
   
   session: {
-    id: 1,
-    firstName: "Jiro",
-    lastName: "Ono",
-    email: "thesushigod@opentable.com"
+    currentUser: {
+      id: 1,
+      username: 'jiro'
+      firstName: "Jiro",
+      lastName: "Ono",
+      email: "thesushigod@opentable.com",
+      phoneNumber: ''
+    }
   }
 }
 ```
