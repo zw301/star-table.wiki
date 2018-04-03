@@ -1,6 +1,6 @@
-### Welcome to the fullstack wiki!
+### Welcome to the star Table wiki!
  
-# Star Table P
+# Production Page
 
 [StarTable Live](https://github.com/zw301/starTable/wiki)  ( coming soon...)
 
