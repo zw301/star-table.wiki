@@ -9,7 +9,10 @@ Sample State
         email: 'psyduck@pokemon.com',
         firstName: 'Psyaya',
         lastName: 'Duck',
-        phoneNumber: ''
+        phoneNumber: '',
+        reservations: [10,88],
+        favoriteIds: [1,2,3]
+        reviewIds: [2,5]
       }
     }
     restaurants: {
@@ -28,6 +31,9 @@ Sample State
         rating: 5,
         numOfRating: 100,
         numOfReview: 100,
+        photoIds:[2,5,6],
+        reservations: [62,78,99,123]
+        reviewIds: [34,98,100]
       }
       // ...more restaurants
     }
