@@ -8,8 +8,12 @@ Database Schema
 | email         | string        | not null, indexed, unique |
 | first_name    | string        | not null         |
 | last_name     | string        | not null       |
+| phone_number  | string        | optional      |
 |password_digest| string        | not null             |
 |session_token  | string        | not null             |
+- has_many reservations, (references reservation)
+- has_many favorites, (references favorite)
+- has_many restaurants, (through favorites)
 
 
 ### restaurant
@@ -26,9 +30,13 @@ Database Schema
 | open_time     | string        | not null             |
 | close_time    | string        | not null             |
 | cuisine       | string        | not null             |
-| rating        | integer       |             |
-|num_of_rating  | integer       |             |
-|num_of_review  | integer       |             |
+| rating        | integer       |  optional            |
+|num_of_rating  | integer       |  optional            |
+|num_of_review  | integer       |  optional            |
+- has_many users, (through favorites)
+- has_many reservations, (references reservation)
+- has_many photos
+- has_many reviews
 
 ### photo
 | Column Name   | Data Type   |        Requires      |
@@ -47,7 +55,8 @@ Database Schema
 |time           | string       | not null             |
 |date           | string        | not null             |
 |seats          | integer       | not null             |
-
+- has_one user, (references user)
+- has_one restaurant, (references restaurant)
 
 
 ### favorite
@@ -67,3 +76,4 @@ Database Schema
 | restaurant_id | integer       | not null             |
 | rating        | integer       | not null             |
 | comment       | text          |             |
+- has_one restaurant, (references restaurant)
