@@ -39,7 +39,7 @@ Database Schema
 - has_many photos
 - has_many reviews
 
-- logo_img: ensure_img_url method or a default)
+- logo_img: ensure_img_url method or a default
 
 ## `photo`
 | Column Name   | Data Type     |        Requires      |
