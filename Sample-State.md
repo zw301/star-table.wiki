@@ -5,7 +5,6 @@ Sample State
     users: {
       99: {
         id: 99,
-        username: 'psyduck',
         email: 'psyduck@pokemon.com',
         firstName: 'Psyaya',
         lastName: 'Duck',
@@ -88,7 +87,6 @@ Sample State
   session: {
     currentUser: {
       id: 1,
-      username: 'jiro'
       firstName: "Jiro",
       lastName: "Ono",
       email: "thesushigod@opentable.com",
