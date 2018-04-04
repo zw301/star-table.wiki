@@ -4,7 +4,6 @@ Database Schema
 | Column Name    | Data Type     |        Requires      |
 | :------------- |:------------- | :--------------------|
 | `id`          | integer       | not null, primary key|
-| `username`      | string        | not null, indexed, unique |
 | `email`          | string        | not null, indexed, unique |
 | `first_name`     | string        | not null         |
 | `last_name`      | string        | not null       |
