@@ -26,7 +26,7 @@ Database Schema
 | `city`          | string        | not null             |
 | `state`         | string        | not null             |
 | `zipcode`       | string        | not null             |
-| `phone`         | string        | not null             |
+| `phone_number`         | string        | not null             |
 | `open_time`     | string        | not null             |
 | `close_time`    | string        | not null             |
 | `cuisine`       | string        | not null             |
