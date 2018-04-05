@@ -31,15 +31,14 @@ Database Schema
 | `close_time`    | string        | not null             |
 | `cuisine`       | string        | not null             |
 | `description `  | string        | optional             |
-| `logo`          | string        | optional             |
+| `logo`          | string        | not null             |
 | `rating_sum`    | integer       |  optional            |
 |`num_of_rating`  | integer       |  optional            |
 |`num_of_review`  | integer       |  optional            |
 - has_many reservations, (references reservation)
 - has_many photos
 - has_many reviews
-
-- logo_img: ensure_img_url method or a default
+- logo: ensure_img_url method or a default
 
 ## `photo`
 | Column Name   | Data Type     |        Requires      |
