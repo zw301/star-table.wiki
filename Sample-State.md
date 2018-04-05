@@ -28,9 +28,6 @@ Sample State
         openTime: '12:00:00',
         closeTime: '22:00:00',
         cuisine: 'Japanese',
-        ratingSum: 500,
-        numOfRating: 100,
-        numOfReview: 100,
         photoIds:[2,5,6],
         reservations: [62,78,99,123]
         reviewIds: [34,98,100]
