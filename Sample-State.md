@@ -23,7 +23,7 @@ Sample State
         star: 3,
         city: 'New York',
         state: 'NY',
-        zipcode: 10019
+        zipcode: '10019',
         phone_number: '212-823-9800',
         openTime: '12:00:00',
         closeTime: '22:00:00',
