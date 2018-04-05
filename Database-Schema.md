@@ -29,7 +29,7 @@ Database Schema
 | `open_time`     | string        | not null             |
 | `close_time`    | string        | not null             |
 | `cuisine`       | string        | not null             |
-| `logo`      | string        | not null             |
+| `logo`      | string        | optional             |
 | `rating_sum`        | integer       |  optional            |
 |`num_of_rating`  | integer       |  optional            |
 |`num_of_review`  | integer       |  optional            |
