@@ -24,6 +24,7 @@ Database Schema
 | `address`       | string        | not null             |
 | `star`          | integer       | not null             |
 | `city`          | string        | not null             |
+| `state`         | string        | not null             |
 | `zipcode`       | string        | not null             |
 | `phone`         | string        | not null             |
 | `open_time`     | string        | not null             |
