@@ -1,6 +1,6 @@
 ### Welcome to the Star Table wiki!
 
-[StarTable Live](https://github.com/zw301/starTable/wiki)  ( coming soon...)
+[Star Table Live](https://startable.herokuapp.com/#/)
 
 + [Component Hierarchy](https://github.com/zw301/fullstack/wiki/Component-Hierarchy)
 
