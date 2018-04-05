@@ -29,8 +29,8 @@ Database Schema
 | `open_time`     | string        | not null             |
 | `close_time`    | string        | not null             |
 | `cuisine`       | string        | not null             |
-| `logo_img`      | string        | not null             |
-| `rating`        | integer       |  optional            |
+| `logo`      | string        | not null             |
+| `rating_sum`        | integer       |  optional            |
 |`num_of_rating`  | integer       |  optional            |
 |`num_of_review`  | integer       |  optional            |
 - has_many reservations, (references reservation)
