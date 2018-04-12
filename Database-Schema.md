@@ -38,13 +38,6 @@ Database Schema
 - has_many reviews
 - logo: ensure_logo method to set a default logo
 
-## `photo`
-| Column Name   | Data Type     |        Requires      |
-| :-------------|:------------- | :--------------------|
-| `id`            | string        |  not null, primary key  |
-|`url`            | string        |  not null  |
-|`restaurant_id`  | integer       | not null, foreign key, index|
-- belongs_to a restaurant, (references restaurant)
 
 ## `reservation`
 | Column Name   | Data Type     |        Requires      |
